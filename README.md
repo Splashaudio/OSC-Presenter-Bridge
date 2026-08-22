@@ -1,2 +1,2 @@
 # OSC-Presenter-Bridge
-Acts as a bridge between presenteation remotes, such as Perfict Cue, and OSC devices
+Acts as a bridge between presentation remotes, such as Perfect Cue, and OSC devices
